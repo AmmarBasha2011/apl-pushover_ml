@@ -1,0 +1,20 @@
+{
+  "name": "pushover_ml",
+  "package": "pushover-ml",
+  "version": "1.0.0",
+  "title": "مكتبة pushover_ml للغة APL",
+  "description": "مكتبة pushover_ml للغة APL. كلمات عربية للغة APL تلف حزمة pushover_ml.",
+  "entry": "pushover_ml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pushover-ml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pushover_ml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pushover_ml"
+}
